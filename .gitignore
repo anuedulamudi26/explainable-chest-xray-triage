@@ -1,0 +1,14 @@
+.venv/
+.vscode/
+Dataset/
+chest_xray_dataset/
+*.tar.gz
+*.zip
+*.pth
+data/review_images/
+data/review_queue.csv
+review_queue.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
